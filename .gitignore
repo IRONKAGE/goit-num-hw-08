@@ -208,3 +208,6 @@ __marimo__/
 
 # AI Model Files
 AI_Models/
+
+# Logs and Generated Reports
+*.csv
